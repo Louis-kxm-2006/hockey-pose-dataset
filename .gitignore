@@ -1,0 +1,6 @@
+.tools/
+pictures/
+review_blurry/
+*.pt
+__pycache__/
+runs/
